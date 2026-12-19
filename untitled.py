@@ -21,7 +21,7 @@ while True:
   else:
     print(f"less goo! you got it in {tries} tries.")
     if tries < 5:
-      print(f"you guessed it in {tries} tries, so you recive 10$ as reward.")
+      print(f"You guessed it in {tries} tries, so you will receive 10$ as reward.")
     else:
       print(f"Your tries were {tries}, Unfortunely thats more than 5 tries better luck next time.")
       break 
