@@ -7,7 +7,7 @@ print("Your work is to guess the number in less than 5 tries.")
 print("If you manage to guess within 5 tries you get a final reward.")
 print("Alright then, ALL THE BEST!")
 
-number = random.randint(1,3)
+number = random.randint(1,100)
 tries = 0 
 
 while True:
