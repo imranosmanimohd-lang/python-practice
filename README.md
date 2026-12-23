@@ -8,6 +8,7 @@ No setup needed. Each badge opens the file in a free online Python editor and ru
 | File | |
 | --- | --- |
 | [`age-verification.py`](./age-verification.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=imranosmanimohd-lang/python-practice/main/age-verification.py) |
+| [`main.py`](./main.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=imranosmanimohd-lang/python-practice/main/main.py) |
 | [`Quiz.py`](./Quiz.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=imranosmanimohd-lang/python-practice/main/Quiz.py) |
 | [`Studentmarks.py`](./Studentmarks.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=imranosmanimohd-lang/python-practice/main/Studentmarks.py) |
 | [`untitled.py`](./untitled.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=imranosmanimohd-lang/python-practice/main/untitled.py) |
